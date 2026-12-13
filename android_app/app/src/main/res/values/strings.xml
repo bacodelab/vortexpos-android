@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VortexPOS</string>
+    <!-- Canli sunucunuzun giris adresini buraya yazin -->
+    <string name="pos_login_url">https://pos.yerizbirseyler.com/admin/?p=login</string>
+</resources>
